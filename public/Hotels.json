@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "name": "Hotel Le Parisien",
+    "image": "https://images.unsplash.com/photo-1610871512259-032b9669ecc0?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8SG90ZWwlMjBMZSUyMFBhcmlzaWVufGVufDB8fDB8fHww",
+    "description": "A stylish boutique hotel in the heart of Paris, steps away from the Eiffel Tower.",
+    "rating": 4.6,
+    "roomAvailability": true,
+    "location": "Paris",
+    "roomType": "Deluxe Double Room"
+  },
+  {
+    "id": 2,
+    "name": "Eiffel View Stay",
+    "image": "https://images.unsplash.com/photo-1610843191408-5af17d7583ef?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTZ8fHBhcmlzJTIwaG90ZWxzfGVufDB8fDB8fHww",
+    "description": "Modern comfort with breathtaking views of the Eiffel Tower and close to local cafés.",
+    "rating": 4.8,
+    "roomAvailability": true,
+    "location": "Paris",
+    "roomType": "Superior King Room"
+  },
+  {
+    "id": 3,
+    "name": "Louvre Grand Hotel",
+    "image": "https://images.unsplash.com/photo-1590073459676-585d23a0ec4a?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjN8fExvdXZyZSUyMEdyYW5kJTIwSG90ZWx8ZW58MHx8MHx8fDA%3D",
+    "description": "Luxury hotel within walking distance of the Louvre Museum and Notre-Dame.",
+    "rating": 4.9,
+    "roomAvailability": false,
+    "location": "Paris",
+    "roomType": "Executive Suite"
+  },
+  {
+    "id": 4,
+    "name": "Kyoto Zen Inn",
+    "image": "https://images.unsplash.com/photo-1646877765097-8b3389ce95f2?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8S3lvdG8lMjBaZW4lMjBJbm58ZW58MHx8MHx8fDA%3D",
+    "description": "A peaceful retreat near traditional shrines and serene bamboo groves.",
+    "rating": 4.7,
+    "roomAvailability": true,
+    "location": "Kyoto",
+    "roomType": "Traditional Tatami Room"
+  },
+  {
+    "id": 5,
+    "name": "Sakura Garden Hotel",
+    "image": "https://images.unsplash.com/flagged/photo-1556947890-0e997b0c9ef2?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTh8fFNha3VyYSUyMEdhcmRlbiUyMEhvdGVsfGVufDB8fDB8fHww",
+    "description": "Charming boutique stay with cherry blossom views and garden surroundings.",
+    "rating": 4.5,
+    "roomAvailability": true,
+    "location": "Kyoto",
+    "roomType": "Garden View Suite"
+  },
+  {
+    "id": 6,
+    "name": "Kyoto Royal Hotel",
+    "image": "https://images.unsplash.com/photo-1568475988127-2f88ae8c0f25?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8S3lvdG8lMjBSb3lhbCUyMEhvdGVsfGVufDB8fDB8fHww",
+    "description": "Located in downtown Kyoto, near the best restaurants and heritage sites.",
+    "rating": 4.8,
+    "roomAvailability": false,
+    "location": "Kyoto",
+    "roomType": "Modern King Room"
+  },
+  {
+    "id": 7,
+    "name": "Maldives Ocean Bliss",
+    "image": "https://images.unsplash.com/photo-1553512313-64af79fdfe9c?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8TWFsZGl2ZXMlMjBPY2VhbiUyMEJsaXNzJTIwaG90ZWx8ZW58MHx8MHx8fDA%3D",
+    "description": "Overwater bungalows with private pools and direct ocean access.",
+    "rating": 4.9,
+    "roomAvailability": true,
+    "location": "Maldives",
+    "roomType": "Overwater Villa"
+  },
+  {
+    "id": 8,
+    "name": "Coral Lagoon Resort",
+    "image": "https://images.unsplash.com/photo-1567071904534-d45af7ec2446?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8Q29yYWwlMjBMYWdvb24lMjBSZXNvcnR8ZW58MHx8MHx8fDA%3D",
+    "description": "A tropical island resort perfect for snorkeling and marine life exploration.",
+    "rating": 4.7,
+    "roomAvailability": true,
+    "location": "Maldives",
+    "roomType": "Lagoon Bungalow"
+  },
+  {
+    "id": 9,
+    "name": "Azure Sands Retreat",
+    "image": "https://images.unsplash.com/photo-1439130490301-25e322d88054?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "description": "Luxury and tranquility blend at this beachfront paradise.",
+    "rating": 5.0,
+    "roomAvailability": false,
+    "location": "Maldives",
+    "roomType": "Beachfront Suite"
+  },
+  {
+    "id": 10,
+    "name": "Cave Hotel Cappadocia",
+    "image": "https://images.unsplash.com/photo-1669111958842-76794e19f707?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8Q2F2ZSUyMEhvdGVsJTIwQ2FwcGFkb2NpYXxlbnwwfHwwfHx8MA%3D%3D",
+    "description": "A unique cave hotel experience with panoramic sunrise balloon views.",
+    "rating": 4.8,
+    "roomAvailability": true,
+    "location": "Cappadocia",
+    "roomType": "Cave Suite"
+  },
+  {
+    "id": 11,
+    "name": "Balloon View Lodge",
+    "image": "https://images.unsplash.com/photo-1637730827702-de34e9ae4ede?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NTV8fEJhbGxvb24lMjBWaWV3JTIwTG9kZ2UlMjBob3RlbHxlbnwwfHwwfHx8MA%3D%3D",
+    "description": "Rustic charm meets modern luxury in this hilltop stay in Göreme.",
+    "rating": 4.6,
+    "roomAvailability": true,
+    "location": "Cappadocia",
+    "roomType": "Panoramic Room"
+  },
+  {
+    "id": 12,
+    "name": "Fairy Chimney Suites",
+    "image": "https://images.unsplash.com/photo-1612049695563-66e607c92327?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8RmFpcnklMjBDaGltbmV5JTIwU3VpdGVzJTIwaG90ZWxzfGVufDB8fDB8fHww",
+    "description": "Stay in rooms carved into fairy chimneys — truly one of a kind.",
+    "rating": 4.9,
+    "roomAvailability": false,
+    "location": "Cappadocia",
+    "roomType": "Heritage Cave Room"
+  },
+  {
+    "id": 13,
+    "name": "The Manhattan Stay",
+    "image": "https://plus.unsplash.com/premium_photo-1714051661316-4432704b02f8?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8VGhlJTIwTWFuaGF0dGFuJTIwU3RheXxlbnwwfHwwfHx8MA%3D%3D",
+    "description": "Centrally located near Times Square, offering luxury and convenience.",
+    "rating": 4.7,
+    "roomAvailability": true,
+    "location": "New York City",
+    "roomType": "Skyline Suite"
+  },
+  {
+    "id": 14,
+    "name": "Central Park Hotel",
+    "image": "https://images.unsplash.com/photo-1688166815223-594655d6157b?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8Q2VudHJhbCUyMFBhcmslMjBIb3RlbCcnfGVufDB8fDB8fHww",
+    "description": "Classic New York charm right across from Central Park.",
+    "rating": 4.6,
+    "roomAvailability": true,
+    "location": "New York City",
+    "roomType": "Double Room with View"
+  },
+  {
+    "id": 15,
+    "name": "Broadway Luxe Inn",
+    "image": "https://images.unsplash.com/photo-1588539016609-f8a62ef2a2ce?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "description": "Elegant interiors and a 5-minute walk to the best theaters on Broadway.",
+    "rating": 4.9,
+    "roomAvailability": false,
+    "location": "New York City",
+    "roomType": "Luxury Queen Suite"
+  },
+  {
+    "id": 16,
+    "name": "Lake Louise Chalet",
+    "image": "https://images.unsplash.com/photo-1568308546121-ca2afe8ef14c?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8TGFrZSUyMExvdWlzZSUyMENoYWxldCUyMGhvdGVsfGVufDB8fDB8fHww",
+    "description": "Lakeside alpine chalet offering breathtaking views and nature trails.",
+    "rating": 4.8,
+    "roomAvailability": true,
+    "location": "Banff National Park",
+    "roomType": "Lake View Room"
+  },
+  {
+    "id": 17,
+    "name": "Banff Mountain Lodge",
+    "image": "https://images.unsplash.com/photo-1595536019534-478f7f79bf1a?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "description": "Surrounded by majestic peaks, perfect for hiking and wildlife watching.",
+    "rating": 4.7,
+    "roomAvailability": true,
+    "location": "Banff National Park",
+    "roomType": "Alpine Suite"
+  },
+  {
+    "id": 18,
+    "name": "Rocky Ridge Resort",
+    "image": "https://images.unsplash.com/photo-1543429150-3ef9400a8f1b?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8Um9ja3klMjBSaWRnZSUyMFJlc29ydHxlbnwwfHwwfHx8MA%3D%3D",
+    "description": "Rustic luxury retreat in the heart of Banff’s wilderness.",
+    "rating": 4.9,
+    "roomAvailability": false,
+    "location": "Banff National Park",
+    "roomType": "Forest Cabin"
+  },
+  {
+    "id": 19,
+    "name": "Sunset Cliff Villas",
+    "image": "https://images.unsplash.com/photo-1576468714661-1b432b644fb4",
+    "description": "Romantic cliffside villas overlooking the Santorini caldera.",
+    "rating": 4.9,
+    "roomAvailability": true,
+    "location": "Santorini",
+    "roomType": "Romantic Villa"
+  },
+  {
+    "id": 20,
+    "name": "White Dome Suites",
+    "image": "https://images.unsplash.com/photo-1587304877808-2458aeb58b6e",
+    "description": "Iconic whitewashed hotel with traditional Cycladic design.",
+    "rating": 4.6,
+    "roomAvailability": true,
+    "location": "Santorini",
+    "roomType": "Junior Suite"
+  },
+  {
+    "id": 21,
+    "name": "Oia View Hotel",
+    "image": "https://images.unsplash.com/photo-1618427307146-579c3ac69cf4",
+    "description": "Capture magical sunsets from this elegant retreat in Oia.",
+    "rating": 4.8,
+    "roomAvailability": false,
+    "location": "Santorini",
+    "roomType": "Premium Suite with Terrace"
+  },
+  {
+    "id": 22,
+    "name": "Ubud Forest Resort",
+    "image": "https://images.unsplash.com/photo-1568605114967-8130f3a36994",
+    "description": "Tucked in Ubud’s lush jungle, perfect for a wellness escape.",
+    "rating": 4.7,
+    "roomAvailability": true,
+    "location": "Bali",
+    "roomType": "Jungle Villa"
+  },
+  {
+    "id": 23,
+    "name": "Kuta Beachfront Hotel",
+    "image": "https://images.unsplash.com/photo-1608219731884-06f5b15b3c8f",
+    "description": "Steps away from Kuta Beach with vibrant nightlife and surf.",
+    "rating": 4.6,
+    "roomAvailability": true,
+    "location": "Bali",
+    "roomType": "Ocean View Room"
+  },
+  {
+    "id": 24,
+    "name": "Bali Tranquil Stay",
+    "image": "https://images.unsplash.com/photo-1601981546091-21c1fcb47e5e",
+    "description": "Serene, tropical resort ideal for yoga, meditation, and peace.",
+    "rating": 4.9,
+    "roomAvailability": false,
+    "location": "Bali",
+    "roomType": "Private Villa"
+  }
+]
